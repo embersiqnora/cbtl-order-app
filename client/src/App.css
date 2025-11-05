@@ -1,0 +1,19 @@
+.App {
+  text-align: center;
+  padding: 20px;
+}
+
+.App-logo {
+  height: 150px;       /* adjust size */
+  margin-bottom: 20px; /* space below the logo */
+  animation: none;    /* disable spinning */
+}
+
+input[type="file"] {
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin-top: 30px;
+}
